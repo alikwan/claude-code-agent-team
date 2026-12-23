@@ -83,8 +83,12 @@
 </tr>
 </table>
 
+</div>
+
 > [!NOTE]
 > **ليس كل تغيير بحاجة إلى ست مراحل.** الإصلاح الصغير الذي يستوفي كل بنود قائمة أهلية صارمة يسلك **مسار الـ hotfix** ذا المراحل الثلاث — خطة ← بناء + مراجعة ← توثيق + تسليم. الآليات الكاملة: [playbook/01-pipeline.md](playbook/01-pipeline.md) (EN) — وتتوفر [نظرة عامة على فصول الـ playbook بالعربية](docs/ar/playbook-overview.ar.md).
+
+<div dir="rtl">
 
 ## المزايا
 
@@ -198,8 +202,12 @@ claude --agent team-lead   # the orchestrator IS your main session
 
 ويُضاف وكيل عاشر اختياري، [`test-engineer`](agents/optional/test-engineer.md) (EN)، لدَين الاختبارات المتراكم. لماذا يوجد كل وكيل: [playbook/02-roles.md](playbook/02-roles.md) (EN).
 
+</div>
+
 > [!TIP]
 > **لا تحتاج التسعة جميعًا؟** ابدأ بـ**ثلاثة** — المنسّق + بنّاء واحد + `qa-engineer`. يحفظ ذلك الخاصيتين الأهم (التخطيط قبل الكود، والمراجعة المستقلة). أضف `integration-agent` مع اتساع سطح التوصيل، والمراجِعين الشرطيين حين تمتلك قاعدة بيانات وسطح هجوم، و`documentation-agent` حين يصير لديك مستخدمون. مسار النمو الكامل: [playbook/02-roles.md](playbook/02-roles.md#scaling-the-team-down-and-up) (EN).
+
+<div dir="rtl">
 
 ## ماذا ستحصل عليه
 
@@ -239,6 +247,8 @@ claude --agent team-lead   # the orchestrator IS your main session
 
 ## لمن هذا المستودع (ولمن ليس له)
 
+</div>
+
 > [!TIP]
 > **هذا لك إذا كنت:** تشغّل Claude Code على قاعدة كود حقيقية طويلة العمر — وحدك أو ضمن فريق صغير — وتريد أن تصلك التغييرات التي يبنيها الذكاء الاصطناعي مخطَّطةً ومُراجَعةً ومتكاملةً وموثّقةً ومثبَّتةً بـ commits منضبطة، بدل أن تُرَشّ عشوائيًا في شجرة العمل لديك.
 
@@ -246,6 +256,8 @@ claude --agent team-lead   # the orchestrator IS your main session
 
 > [!CAUTION]
 > **ليس لك إذا كنت:** تريد سربَ وكلاء مستقلًا بالكامل (انظر CrewAI / AutoGen — رفٌّ مختلف)، أو تستخدم سلسلة أدوات غير Claude Code (*المنهجية* تنتقل، لكن صيغة ملفات الوكلاء لن تنتقل)، أو كان مشروعك تجربةَ عطلة نهاية أسبوع تُرمى لاحقًا، حيث يكلّفك خط أنابيب من 6 مراحل أكثر مما يحميك. راجع [متى *لا* تستخدم خط الأنابيب الكامل](docs/faq.md#when-should-i-not-use-the-full-pipeline) (EN).
+
+<div dir="rtl">
 
 ## بمَ يختلف هذا عن مستودعات الوكلاء الأخرى؟
 

@@ -1,0 +1,124 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="960" height="470" viewBox="0 0 960 470" role="img" aria-labelledby="t d">
+<title id="t">Claude Code Agent Team</title>
+<desc id="d">A battle-tested multi-agent delivery pipeline for Claude Code. You approve at two gates; a team-lead orchestrator, the sole git owner, drives eight specialists that build, review, wire and document. 200+ production releases, 9 agents, 6 pipeline stages, 2 human approval gates, 4 commit checkpoints.</desc>
+<defs>
+  <linearGradient id="brand" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#2563EB"/><stop offset="1" stop-color="#7C3AED"/></linearGradient>
+  <linearGradient id="rule" x1="0" y1="0" x2="1" y2="0"><stop offset="0" stop-color="#2563EB"/><stop offset="1" stop-color="#7C3AED"/></linearGradient>
+  <radialGradient id="glow" cx="71%" cy="30%" r="52%"><stop offset="0" stop-color="#2563EB" stop-opacity=".22"/><stop offset=".55" stop-color="#7C3AED" stop-opacity=".05"/><stop offset="1" stop-color="#7C3AED" stop-opacity="0"/></radialGradient>
+  <pattern id="dots" width="22" height="22" patternUnits="userSpaceOnUse"><circle cx="2" cy="2" r="1.1" fill="#7d8590"/></pattern>
+  <linearGradient id="fade" x1="0" y1="0" x2="1" y2="0"><stop offset=".36" stop-color="#fff" stop-opacity="0"/><stop offset=".62" stop-color="#fff" stop-opacity="1"/></linearGradient>
+  <mask id="reveal"><rect width="960" height="372" fill="url(#fade)"/></mask>
+  <clipPath id="frame"><rect x=".5" y=".5" width="959" height="469" rx="18"/></clipPath>
+</defs>
+<style>
+  @media (prefers-reduced-motion: reduce) { .sig { display: none } }
+</style>
+
+<g clip-path="url(#frame)">
+  <rect width="960" height="470" fill="#ffffff" fill-opacity=".035"/>
+  <rect width="960" height="372" fill="url(#glow)"/>
+  <rect width="960" height="372" fill="url(#dots)" opacity=".45" mask="url(#reveal)"/>
+  <rect y="372" width="960" height="98" fill="#010409" fill-opacity=".35"/>
+  <rect width="960" height="4" fill="url(#rule)"/>
+</g>
+<rect x=".5" y=".5" width="959" height="469" rx="18" fill="none" stroke="#3d444d"/>
+
+<g transform="translate(52,58) scale(0.25000)">
+    <rect x="8" y="8" width="240" height="240" rx="52" fill="url(#brand)"/>
+    <g stroke="#FFFFFF" stroke-width="11" fill="none" stroke-linecap="round" stroke-linejoin="round">
+      <path d="M128 100 V126"/><path d="M70 158 V140 Q70 126 84 126 H172 Q186 126 186 140 V158"/><path d="M128 126 V158"/>
+    </g>
+    <circle cx="128" cy="76" r="26" fill="#FFFFFF"/><circle cx="128" cy="76" r="10" fill="#F97316"/>
+    <circle cx="70" cy="178" r="19" fill="#FFFFFF"/><circle cx="128" cy="178" r="19" fill="#FFFFFF"/><circle cx="186" cy="178" r="19" fill="#FFFFFF"/>
+    <circle cx="70" cy="178" r="7" fill="#2563EB"/><circle cx="128" cy="178" r="7" fill="#2563EB"/><circle cx="186" cy="178" r="7" fill="#2563EB"/>
+  </g>
+<text x="50" y="186" font-family="-apple-system,BlinkMacSystemFont,'Segoe UI','Noto Sans',Helvetica,Arial,sans-serif" font-size="50" font-weight="800" fill="#f0f6fc" letter-spacing="-1.4">Claude Code</text>
+<text x="50" y="240" font-family="-apple-system,BlinkMacSystemFont,'Segoe UI','Noto Sans',Helvetica,Arial,sans-serif" font-size="50" font-weight="800" fill="#f0f6fc" letter-spacing="-1.4">Agent Team</text>
+<text x="52" y="278" font-family="-apple-system,BlinkMacSystemFont,'Segoe UI','Noto Sans',Helvetica,Arial,sans-serif" font-size="17" fill="#9198a1">A battle-tested multi-agent delivery</text>
+<text x="52" y="301" font-family="-apple-system,BlinkMacSystemFont,'Segoe UI','Noto Sans',Helvetica,Arial,sans-serif" font-size="17" fill="#9198a1">pipeline for Claude Code.</text>
+<text x="52" y="336" font-family="-apple-system,BlinkMacSystemFont,'Segoe UI','Noto Sans',Helvetica,Arial,sans-serif" font-size="15" fill="#9198a1">منهجية تطوير متعددة الوكلاء، مجرّبة في الإنتاج</text>
+<rect x="582" y="40" width="200" height="30" rx="15" fill="#F97316" fill-opacity=".14" stroke="#F97316" stroke-opacity=".45"/>
+<path d="M605 49.5 L610.5 55 L605 60.5 L599.5 55 Z" fill="#F97316"/>
+<text x="691" y="59.5" font-family="-apple-system,BlinkMacSystemFont,'Segoe UI','Noto Sans',Helvetica,Arial,sans-serif" font-size="13" text-anchor="middle" fill="#f0f6fc"><tspan font-weight="700">you</tspan><tspan fill="#9198a1"> · two approval gates</tspan></text>
+<path d="M682 70 V90" stroke="#656c76" stroke-width="2" stroke-linecap="round"/>
+<g>
+<rect x="542" y="90" width="280" height="50" rx="14" fill="url(#brand)"/>
+<circle cx="570" cy="115" r="10" fill="#fff"/><circle cx="570" cy="115" r="4" fill="#F97316"/>
+<text x="690" y="112" font-family="ui-monospace,SFMono-Regular,'SF Mono',Menlo,Consolas,'Liberation Mono',monospace" font-size="15" font-weight="700" text-anchor="middle" fill="#fff">team-lead</text>
+<text x="690" y="129" font-family="-apple-system,BlinkMacSystemFont,'Segoe UI','Noto Sans',Helvetica,Arial,sans-serif" font-size="11.5" text-anchor="middle" fill="#fff" fill-opacity=".86">orchestrator · sole git owner</text>
+</g>
+<g fill="none" stroke="#656c76" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+<path d="M682 140 V174"/>
+<path d="M510 174 V170 Q510 158 522 158 H842 Q854 158 854 170 V174"/>
+</g>
+<g class="sig" opacity="0"><circle r="7" fill="#F97316" fill-opacity=".22"/><circle r="3.4" fill="#F97316"/><animateMotion path="M682 70 V90" dur="6s" begin="1.2s" repeatCount="3" calcMode="linear" keyPoints="0;0;1;1" keyTimes="0;0;0.08;1"/><animate attributeName="opacity" dur="6s" begin="1.2s" repeatCount="3" values="0;0;1;1;0;0" keyTimes="0;0;0.02;0.06;0.08;1"/></g>
+<g class="sig" opacity="0"><circle r="7" fill="#79B8FF" fill-opacity=".22"/><circle r="3.4" fill="#79B8FF"/><animateMotion path="M682 140 V158 H522 Q510 158 510 170 V175" dur="6s" begin="1.2s" repeatCount="3" calcMode="linear" keyPoints="0;0;1;1" keyTimes="0;0.12;0.34;1"/><animate attributeName="opacity" dur="6s" begin="1.2s" repeatCount="3" values="0;0;1;1;0;0" keyTimes="0;0.12;0.14;0.32;0.34;1"/></g>
+<g class="sig" opacity="0"><circle r="7" fill="#79B8FF" fill-opacity=".22"/><circle r="3.4" fill="#79B8FF"/><animateMotion path="M682 140 V175" dur="6s" begin="1.2s" repeatCount="3" calcMode="linear" keyPoints="0;0;1;1" keyTimes="0;0.12;0.26;1"/><animate attributeName="opacity" dur="6s" begin="1.2s" repeatCount="3" values="0;0;1;1;0;0" keyTimes="0;0.12;0.14;0.24;0.26;1"/></g>
+<g class="sig" opacity="0"><circle r="7" fill="#79B8FF" fill-opacity=".22"/><circle r="3.4" fill="#79B8FF"/><animateMotion path="M682 140 V158 H842 Q854 158 854 170 V175" dur="6s" begin="1.2s" repeatCount="3" calcMode="linear" keyPoints="0;0;1;1" keyTimes="0;0.12;0.34;1"/><animate attributeName="opacity" dur="6s" begin="1.2s" repeatCount="3" values="0;0;1;1;0;0" keyTimes="0;0.12;0.14;0.32;0.34;1"/></g>
+<g>
+<circle cx="510" cy="181" r="6.5" fill="#2563EB"/><circle cx="510" cy="181" r="2.4" fill="#fff"/>
+<text x="510" y="207" font-family="-apple-system,BlinkMacSystemFont,'Segoe UI','Noto Sans',Helvetica,Arial,sans-serif" font-size="11" font-weight="700" text-anchor="middle" fill="#79B8FF" letter-spacing="1.3">BUILD</text>
+<text x="510" y="222" font-family="-apple-system,BlinkMacSystemFont,'Segoe UI','Noto Sans',Helvetica,Arial,sans-serif" font-size="11" text-anchor="middle" fill="#9198a1">write code</text>
+</g>
+<g>
+<rect x="428.0" y="234" width="164" height="26" rx="13" fill="#ffffff" fill-opacity=".055" stroke="#3d444d"/>
+<text x="510" y="251.2" font-family="ui-monospace,SFMono-Regular,'SF Mono',Menlo,Consolas,'Liberation Mono',monospace" font-size="12" font-weight="500" text-anchor="middle" fill="#f0f6fc">backend-dev</text>
+</g>
+<g>
+<rect x="428.0" y="266" width="164" height="26" rx="13" fill="#ffffff" fill-opacity=".055" stroke="#3d444d"/>
+<text x="510" y="283.2" font-family="ui-monospace,SFMono-Regular,'SF Mono',Menlo,Consolas,'Liberation Mono',monospace" font-size="12" font-weight="500" text-anchor="middle" fill="#f0f6fc">frontend-dev</text>
+</g>
+<g>
+<rect x="428.0" y="298" width="164" height="26" rx="13" fill="#ffffff" fill-opacity=".055" stroke="#656c76" stroke-dasharray="4 3"/>
+<text x="510" y="315.2" font-family="ui-monospace,SFMono-Regular,'SF Mono',Menlo,Consolas,'Liberation Mono',monospace" font-size="12" font-weight="500" text-anchor="middle" fill="#f0f6fc">ui-ux-designer</text>
+</g>
+<g>
+<circle cx="682" cy="181" r="6.5" fill="#3fb950"/><circle cx="682" cy="181" r="2.4" fill="#fff"/>
+<text x="682" y="207" font-family="-apple-system,BlinkMacSystemFont,'Segoe UI','Noto Sans',Helvetica,Arial,sans-serif" font-size="11" font-weight="700" text-anchor="middle" fill="#3fb950" letter-spacing="1.3">REVIEW</text>
+<text x="682" y="222" font-family="-apple-system,BlinkMacSystemFont,'Segoe UI','Noto Sans',Helvetica,Arial,sans-serif" font-size="11" text-anchor="middle" fill="#9198a1">read-only judges</text>
+</g>
+<g>
+<rect x="600.0" y="234" width="164" height="26" rx="13" fill="#ffffff" fill-opacity=".055" stroke="#3d444d"/>
+<text x="682" y="251.2" font-family="ui-monospace,SFMono-Regular,'SF Mono',Menlo,Consolas,'Liberation Mono',monospace" font-size="12" font-weight="500" text-anchor="middle" fill="#f0f6fc">qa-engineer</text>
+</g>
+<g>
+<rect x="600.0" y="266" width="164" height="26" rx="13" fill="#ffffff" fill-opacity=".055" stroke="#656c76" stroke-dasharray="4 3"/>
+<text x="682" y="283.2" font-family="ui-monospace,SFMono-Regular,'SF Mono',Menlo,Consolas,'Liberation Mono',monospace" font-size="12" font-weight="500" text-anchor="middle" fill="#f0f6fc">security-reviewer</text>
+</g>
+<g>
+<rect x="600.0" y="298" width="164" height="26" rx="13" fill="#ffffff" fill-opacity=".055" stroke="#656c76" stroke-dasharray="4 3"/>
+<text x="682" y="315.2" font-family="ui-monospace,SFMono-Regular,'SF Mono',Menlo,Consolas,'Liberation Mono',monospace" font-size="12" font-weight="500" text-anchor="middle" fill="#f0f6fc">migration-reviewer</text>
+</g>
+<g>
+<circle cx="854" cy="181" r="6.5" fill="#7C3AED"/><circle cx="854" cy="181" r="2.4" fill="#fff"/>
+<text x="854" y="207" font-family="-apple-system,BlinkMacSystemFont,'Segoe UI','Noto Sans',Helvetica,Arial,sans-serif" font-size="11" font-weight="700" text-anchor="middle" fill="#B69CFF" letter-spacing="1.3">WIRE &amp; DOCUMENT</text>
+<text x="854" y="222" font-family="-apple-system,BlinkMacSystemFont,'Segoe UI','Noto Sans',Helvetica,Arial,sans-serif" font-size="11" text-anchor="middle" fill="#9198a1">connect, then audit docs</text>
+</g>
+<g>
+<rect x="772.0" y="234" width="164" height="26" rx="13" fill="#ffffff" fill-opacity=".055" stroke="#3d444d"/>
+<text x="854" y="251.2" font-family="ui-monospace,SFMono-Regular,'SF Mono',Menlo,Consolas,'Liberation Mono',monospace" font-size="12" font-weight="500" text-anchor="middle" fill="#f0f6fc">integration-agent</text>
+</g>
+<g>
+<rect x="772.0" y="266" width="164" height="26" rx="13" fill="#ffffff" fill-opacity=".055" stroke="#3d444d"/>
+<text x="854" y="283.2" font-family="ui-monospace,SFMono-Regular,'SF Mono',Menlo,Consolas,'Liberation Mono',monospace" font-size="12" font-weight="500" text-anchor="middle" fill="#f0f6fc">documentation-agent</text>
+</g>
+<g>
+<rect x="784" y="304" width="20" height="10" rx="5" fill="none" stroke="#656c76" stroke-dasharray="4 3"/>
+<text x="812" y="313" font-family="-apple-system,BlinkMacSystemFont,'Segoe UI','Noto Sans',Helvetica,Arial,sans-serif" font-size="11" fill="#7d8590">optional / conditional</text>
+</g>
+<path d="M0 372.5 H960" stroke="#3d444d"/>
+<text x="96" y="420" font-family="-apple-system,BlinkMacSystemFont,'Segoe UI','Noto Sans',Helvetica,Arial,sans-serif" font-size="30" font-weight="800" text-anchor="middle" fill="#f0f6fc" letter-spacing="-.6">200+</text>
+<text x="96" y="442" font-family="-apple-system,BlinkMacSystemFont,'Segoe UI','Noto Sans',Helvetica,Arial,sans-serif" font-size="12.5" text-anchor="middle" fill="#9198a1">production releases</text>
+<path d="M192.5 394 V448" stroke="#3d444d"/>
+<text x="288" y="420" font-family="-apple-system,BlinkMacSystemFont,'Segoe UI','Noto Sans',Helvetica,Arial,sans-serif" font-size="30" font-weight="800" text-anchor="middle" fill="#f0f6fc" letter-spacing="-.6">9</text>
+<text x="288" y="442" font-family="-apple-system,BlinkMacSystemFont,'Segoe UI','Noto Sans',Helvetica,Arial,sans-serif" font-size="12.5" text-anchor="middle" fill="#9198a1">specialized agents</text>
+<path d="M384.5 394 V448" stroke="#3d444d"/>
+<text x="480" y="420" font-family="-apple-system,BlinkMacSystemFont,'Segoe UI','Noto Sans',Helvetica,Arial,sans-serif" font-size="30" font-weight="800" text-anchor="middle" fill="#f0f6fc" letter-spacing="-.6">6</text>
+<text x="480" y="442" font-family="-apple-system,BlinkMacSystemFont,'Segoe UI','Noto Sans',Helvetica,Arial,sans-serif" font-size="12.5" text-anchor="middle" fill="#9198a1">pipeline stages</text>
+<path d="M576.5 394 V448" stroke="#3d444d"/>
+<text x="672" y="420" font-family="-apple-system,BlinkMacSystemFont,'Segoe UI','Noto Sans',Helvetica,Arial,sans-serif" font-size="30" font-weight="800" text-anchor="middle" fill="#f0f6fc" letter-spacing="-.6">2</text>
+<text x="672" y="442" font-family="-apple-system,BlinkMacSystemFont,'Segoe UI','Noto Sans',Helvetica,Arial,sans-serif" font-size="12.5" text-anchor="middle" fill="#9198a1">human approval gates</text>
+<path d="M768.5 394 V448" stroke="#3d444d"/>
+<text x="864" y="420" font-family="-apple-system,BlinkMacSystemFont,'Segoe UI','Noto Sans',Helvetica,Arial,sans-serif" font-size="30" font-weight="800" text-anchor="middle" fill="#f0f6fc" letter-spacing="-.6">4</text>
+<text x="864" y="442" font-family="-apple-system,BlinkMacSystemFont,'Segoe UI','Noto Sans',Helvetica,Arial,sans-serif" font-size="12.5" text-anchor="middle" fill="#9198a1">commit checkpoints</text>
+</svg>

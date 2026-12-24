@@ -1,0 +1,7 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="64" height="64" viewBox="0 0 64 64" role="img" aria-label="Constitution generator">
+  <defs><linearGradient id="g" x1="12" y1="12" x2="52" y2="52" gradientUnits="userSpaceOnUse"><stop offset="0" stop-color="#3B82F6"/><stop offset="1" stop-color="#8B5CF6"/></linearGradient></defs>
+  <rect x="2" y="2" width="60" height="60" rx="14" fill="url(#g)" fill-opacity=".13"/>
+  <g fill="none" stroke="url(#g)" stroke-width="3" stroke-linecap="round" stroke-linejoin="round">
+    <path d="M18 17 Q18 14 21 14 H31 L38 21 V47 Q38 50 35 50 H21 Q18 50 18 47 Z"/><path d="M31 14 V21 H38"/><path d="M23.5 31 H32.5 M23.5 37 H32.5 M23.5 43 H29"/><path d="M48 17 L49.6 22.4 L55 24 L49.6 25.6 L48 31 L46.4 25.6 L41 24 L46.4 22.4 Z" stroke-width="2.4"/><path d="M47.5 39 V45 M44.5 42 H50.5" stroke-width="2.4"/>
+  </g>
+</svg>

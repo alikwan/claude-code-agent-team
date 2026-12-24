@@ -1,5 +1,5 @@
 <svg xmlns="http://www.w3.org/2000/svg" width="64" height="64" viewBox="0 0 64 64" role="img" aria-label="Agents">
-  <rect x="2" y="2" width="60" height="60" rx="14" fill="#EDE9FE"></rect>
+  <rect x="2" y="2" width="60" height="60" rx="14" fill="#7C3AED" fill-opacity=".14"></rect>
   <g fill="none" stroke="#7C3AED" stroke-width="3" stroke-linecap="round" stroke-linejoin="round">
     <circle cx="32" cy="21" r="6"></circle>
     <path d="M32 27 V33"></path>

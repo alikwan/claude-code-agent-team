@@ -13,6 +13,49 @@ and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0
 
 ---
 
+## [Unreleased]
+
+### Changed
+
+- **README redesigned (EN + AR) as a GitHub-native landing page.** One masthead
+  replaces the stacked logo, title, tagline, badges, and banner. The page now
+  runs: how it works (pipeline diagram + the three load-bearing ideas as
+  side-by-side cards) → a six-card features grid → quick start → the team
+  table (now with stage, access, and model tier) → what's in the box (now
+  including `docs/`) → fit, comparison, story → a collapsible FAQ. The
+  separate repository-map code block and the collapsed table of contents are
+  folded into those sections; quick-start commands are unchanged.
+- **All README art follows the reader's GitHub theme.** The hero and the
+  pipeline diagram ship as light/dark pairs served through `<picture>`, drawn
+  on GitHub's own neutrals with the existing brand palette. They are sized for
+  the README column (960-unit canvas, so text renders near 1:1 instead of
+  shrinking to ~10px) and set an explicit system font stack — the previous
+  banner carried no `font-family`, so GitHub rendered it in a serif fallback.
+- **New hero**: the logo's orchestrator-and-builders tree, expanded into the
+  real team — you (two approval gates) → `team-lead` → build / review /
+  wire-and-document agents, with optional and conditional roles dashed — over
+  a five-figure stat band. A brief signal animation runs three times and
+  stops; it is disabled under `prefers-reduced-motion`, and the static frame
+  is complete without it.
+- **Pipeline diagram redrawn** as a 3 × 2 grid: each stage card names its
+  agent and the exact verdict string it must emit, with both human gates,
+  the commit checkpoints A–D, their commit types and conditions, and the
+  hotfix lane.
+- Section icons (`assets/icons/`) use translucent tiles so they sit correctly
+  on dark themes; this also applies wherever the section READMEs show them.
+- README badge row trimmed to five, led by a live `verify` workflow badge. The
+  static production / agents / pipeline badges moved into the hero stat band
+  (their files remain in `assets/badges/`).
+
+### Added
+
+- `assets/features/` — six theme-adaptive feature icons; `assets/icons/docs.svg`.
+
+### Removed
+
+- `assets/hero-banner.svg` and `assets/pipeline-diagram.svg`, superseded by
+  `assets/hero-{light,dark}.svg` and `assets/pipeline-{light,dark}.svg`.
+
 ## [0.2.0] — 2026-07-15
 
 ### Changed

@@ -13,7 +13,7 @@ and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0
 
 ---
 
-## [Unreleased]
+## [0.3.0] — 2026-12-24
 
 ### Changed
 
@@ -55,6 +55,13 @@ and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0
 
 - `assets/hero-banner.svg` and `assets/pipeline-diagram.svg`, superseded by
   `assets/hero-{light,dark}.svg` and `assets/pipeline-{light,dark}.svg`.
+
+### Fixed
+
+- Callouts in the Arabic README render as GitHub alerts again. GitHub only
+  converts `> [!NOTE]`-style blocks at the top level of a document; inside the
+  `<div dir="rtl">` wrapper they had been showing as plain quotes with the
+  literal marker text since 0.2.0. The wrapper now closes around each alert.
 
 ## [0.2.0] — 2026-07-15
 

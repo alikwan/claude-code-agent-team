@@ -1,4 +1,4 @@
-<!-- Translated from README.md @ v0.2.0 + README redesign (2026-11-12). English is canonical — لا تُحرّر هذا الملف دون مزامنة الأصل الإنجليزي -->
+<!-- Translated from README.md @ v0.3.0 (2026-12-24). English is canonical — لا تُحرّر هذا الملف دون مزامنة الأصل الإنجليزي -->
 
 <a id="readme-top"></a>
 
